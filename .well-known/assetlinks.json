@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.wadra1.twa",
+        "sha256_cert_fingerprints": ["13:26:2D:FC:45:7C:57:3E:6E:F6:C9:B9:53:C7:40:BB:B3:24:E6:56:EA:75:1D:AD:A8:6C:A3:A4:C5:18:ED:37"]
+      }
+    }]
